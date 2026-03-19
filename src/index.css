@@ -1,0 +1,10 @@
+body {
+  padding-top: 70px;
+  font-family: Arial, sans-serif;
+}
+h1, h2 {
+  margin-bottom: 20px;
+}
+form input, form textarea {
+  width: 100%;
+}
